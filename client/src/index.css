@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Flat & Clean Mockup Palette */
+  --primary: #2E7D32; 
+  --primary-hover: #1B5E20;
+  --secondary: #4CAF50;
+  --bg-main: #F4F8F4;
+  --bg-card: #FFFFFF;
+  --text-main: #2C3E50;
+  --text-muted: #7F8C8D;
+  --border: #E0E0E0;
+  --status-green: #E8F5E9;
+  --status-text-green: #2E7D32;
+  --status-yellow: #FFF8E1;
+  --status-text-yellow: #F57F17;
+  
+  --shadow-flat: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Mockup Style Card */
+.ui-card {
+  background: var(--bg-card);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-flat);
+  padding: 20px;
+}
+
+/* Flat Button System */
+.button-primary {
+  background: var(--primary);
+  color: white;
+  padding: 10px 24px;
+  border-radius: 4px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button-primary:hover {
+  background: var(--primary-hover);
+}
+
+.button-secondary {
+  background: #FFFFFF;
+  color: var(--primary);
+  padding: 10px 24px;
+  border-radius: 4px;
+  border: 1.5px solid var(--primary);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.input-field-v3 {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: #F9F9F9;
+  font-size: 0.95rem;
+}
+
+.animate-fade {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

@@ -1,0 +1,111 @@
+.auth-page {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4f8f4;
+    padding: 40px 0;
+}
+
+.auth-card-v3 {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+/* Registration layout is wider as in mockup */
+.auth-card-v3.registration-layout {
+    max-width: 600px;
+}
+
+.auth-header-v3 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-header-v3 h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.auth-form-v3 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-v3-wrapper {
+    position: relative;
+}
+
+.input-v3-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+.wallet-connect-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.auth-btn-v3 {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.auth-footer-v3 {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.auth-footer-v3 span {
+    color: var(--primary);
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.role-selector-v3 {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.role-selector-v3 button {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.role-selector-v3 button.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}

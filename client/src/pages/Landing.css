@@ -1,0 +1,115 @@
+.landing-page {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    position: relative;
+    background: #E8F5E9; /* Light green as in mockup */
+}
+
+.landing-bg-gradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.8) 0%, rgba(232,245,233,0.5) 100%);
+    z-index: 0;
+}
+
+.landing-container {
+    position: relative;
+    z-index: 1;
+}
+
+.landing-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    color: #2E7D32;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+
+.landing-actions {
+    display: flex;
+    gap: 20px;
+}
+
+/* Illustration Styles matching the flat mockup icons */
+.landing-illustration {
+    display: flex;
+    justify-content: center;
+}
+
+.illustration-card {
+    width: 450px;
+    height: 300px;
+    position: relative;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.mock-shop {
+    position: absolute;
+    bottom: 60px;
+    right: 40px;
+    width: 120px;
+    height: 100px;
+    background: #4CAF50;
+    border-radius: 4px;
+}
+
+.shop-roof {
+    position: absolute;
+    top: -20px;
+    left: -10px;
+    width: 140px;
+    height: 30px;
+    background: #2E7D32;
+    border-radius: 4px;
+}
+
+.mock-car {
+    position: absolute;
+    bottom: 60px;
+    left: 40px;
+    width: 100px;
+    height: 40px;
+    background: #388E3C;
+    border-radius: 4px;
+}
+
+.car-wheel {
+    position: absolute;
+    bottom: -10px;
+    width: 20px;
+    height: 20px;
+    background: #333;
+    border-radius: 50%;
+}
+.w1 { left: 15px; }
+.w2 { right: 15px; }
+
+.m-tree {
+    position: absolute;
+    bottom: 60px;
+    width: 30px;
+    height: 60px;
+    background: #81C784;
+    border-radius: 15px 15px 0 0;
+}
+.t1 { right: 180px; }
+.t2 { right: 220px; height: 40px; }

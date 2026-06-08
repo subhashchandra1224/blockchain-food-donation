@@ -1,0 +1,135 @@
+/* Mockup Dashboard Styles */
+.dashboard-page {
+    padding: 40px 0;
+}
+
+.dashboard-header-v3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.stats-grid-v3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.stat-card-v3 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.stat-icon-v3 {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-blue { background: #E3F2FD; color: #1E88E5; }
+.icon-green { background: #E8F5E9; color: #2E7D32; }
+.icon-yellow { background: #FFF8E1; color: #F57F17; }
+
+.stat-label-v3 {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+}
+
+.stat-value-v3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+/* Listings Table Style */
+.listings-container-v3 {
+    padding: 0;
+    overflow: hidden;
+}
+
+.listing-row-v3 {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 120px 150px;
+    padding: 20px 30px;
+    border-bottom: 1px solid var(--border);
+    align-items: center;
+}
+
+.listing-row-v3:last-child {
+    border-bottom: none;
+}
+
+.listing-info-v3 h4 {
+    margin-bottom: 4px;
+}
+
+.listing-info-v3 span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.status-indicator-v3 {
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.status-indicator-v3.available { background: #E8F5E9; color: #2E7D32; }
+.status-indicator-v3.requested { background: #FFF8E1; color: #F57F17; }
+.status-indicator-v3.collected { background: #E3F2FD; color: #1E88E5; }
+.status-badge.expired {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #f87171;
+}
+
+/* Modal Styles */
+.modal-overlay-v3 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-card-v3 {
+    width: 450px;
+    position: relative;
+}
+
+.qr-container-v3 {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.pin-input-group-v3 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.pin-input-group-v3 input {
+    width: 45px;
+    height: 55px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+}
